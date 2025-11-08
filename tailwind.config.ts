@@ -57,7 +57,6 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
-<<<<<<< HEAD
         planetarium: {
           green: "#2A6C12",
           "green-light": "#98FF72",
@@ -76,37 +75,16 @@ export default {
           "text-light": "#ABABAB",
           "black-bg": "#19181F",
         },
-=======
-        'planet-green': {
-          DEFAULT: '#2A6C12',
-          light: '#98FF72',
-        },
-        'planet-purple': '#7A5AF8',
-        'planet-pink': '#FE3278',
-        'planet-yellow': '#FCD451',
-        'planet-dark': '#232428',
-        'planet-gray': '#82858F',
-        'planet-border': '#E2E1E8',
-        'planet-bg': '#FCFCFC',
-      },
-      fontFamily: {
-        'poppins': ['Poppins', 'sans-serif'],
-        'inter': ['Inter', 'sans-serif'],
-        'asap': ['Asap', 'sans-serif'],
->>>>>>> d0b5e8e40a54010bdf1c3705fd2946c3a7a55200
       },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
       },
-<<<<<<< HEAD
       fontFamily: {
         poppins: ["Poppins", "sans-serif"],
         asap: ["Asap", "sans-serif"],
       },
-=======
->>>>>>> d0b5e8e40a54010bdf1c3705fd2946c3a7a55200
       keyframes: {
         "accordion-down": {
           from: {

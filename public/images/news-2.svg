@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="374" height="249" viewBox="0 0 374 249">
+  <rect width="374" height="249" fill="#fff0e6"/>
+  <rect width="374" height="120" fill="#FFA500"/>
+  <rect y="120" width="374" height="129" fill="#87CEEB"/>
+  <text x="187" y="140" font-family="Poppins, sans-serif" font-size="14" font-weight="600" fill="#333333" text-anchor="middle">
+    Penyelamatan Anakan
+  </text>
+  <text x="187" y="160" font-family="Poppins, sans-serif" font-size="14" font-weight="600" fill="#333333" text-anchor="middle">
+    Elang Hitam
+  </text>
+</svg>

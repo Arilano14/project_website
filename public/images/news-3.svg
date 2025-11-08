@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="374" height="249" viewBox="0 0 374 249">
+  <rect width="374" height="249" fill="#ffe6e6"/>
+  <rect width="374" height="110" fill="#DC143C"/>
+  <rect y="110" width="374" height="139" fill="#FFD700"/>
+  <text x="187" y="130" font-family="Poppins, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">
+    Upacara Bendera
+  </text>
+  <text x="187" y="150" font-family="Poppins, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">
+    HUT ke-80 RI
+  </text>
+</svg>
